@@ -1,0 +1,18 @@
+<section>
+    <label>wybierz marke</label>
+    <select [(ngModel)]="selected">
+      <option value="all">wszystkie</option>
+      @for (item of marki; track $index) {
+        <option [ngValue] = "item"> {{item}}</option>
+      }
+    </select>
+</section>
+
+<section>
+    @for (item of filterCars; track $index) {
+      <div class="auto">
+        <p> {{item.model}}, {{item.rok}}, {{item.paliwo}}, {{item.koszt}} zł, {{item.moc}}KM</p>
+        <img class="zdj" src={{item.zdj}}>
+      </div>
+    }
+</section>

@@ -1,0 +1,10 @@
+.zdj{
+    width: 400px;
+    height: auto;
+}
+
+.auto{
+    border: 5px solid  black;
+    width: 400px;
+    padding: 20px;
+}
